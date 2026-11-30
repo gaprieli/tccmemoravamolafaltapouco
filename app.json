@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Memora",
+    "slug": "memora",
+    "description": "Diário digital de viagens para guardar e reviver memórias afetivas.",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "O Memora usa a câmera para registrar fotos das suas memórias de viagem.",
+        "NSPhotoLibraryUsageDescription": "O Memora usa a galeria para adicionar fotos às memórias e ao perfil."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#F4EBD8",
+        "foregroundImage": "./assets/icon.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F4EBD8"
+        }
+      ],
+      "expo-status-bar"
+    ]
+  }
+}
